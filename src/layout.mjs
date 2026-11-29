@@ -2,6 +2,7 @@
 // Bands, top to bottom: masthead (date) / 3 lead stories with large drawings /
 // 2 rows of 6 stories with small drawings / regional columns of one-line briefs / source line.
 
+import { worldMap } from './worldmap.mjs';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // Allow **bold** inside story text.
 const rich = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
@@ -21,12 +22,12 @@ html,body{width:1024px;height:1024px;overflow:hidden;background:#f3f1ec;font-fam
 .cal .mo{font-size:13px;font-weight:800;color:#15181d}
 .mt{flex:1;min-width:0;white-space:nowrap}
 .kick{font-size:14px;font-weight:800;letter-spacing:2px;color:#f6c443}
-.h1{font-family:Georgia,'Times New Roman',serif;font-size:45px;font-weight:700;line-height:50px}
+.h1{font-family:Georgia,"Times New Roman",serif;font-size:43px;font-weight:700;line-height:50px}
 .sub{font-size:14px;color:#c9d2e3;margin-top:1px}
-.globe{width:200px;height:96px;flex:none}
+.globe{width:220px;height:104px;flex:none}
 .lead{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px;padding:10px 12px 0}
 .card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.15)}
-.lead .pic{height:146px;position:relative}
+.lead .pic{height:158px;position:relative}
 .pic{overflow:hidden}
 .pic svg{width:100%;height:100%;display:block}
 .tag{font-size:11.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;display:flex;align-items:center;gap:5px}
@@ -36,14 +37,14 @@ html,body{width:1024px;height:1024px;overflow:hidden;background:#f3f1ec;font-fam
 .lead .card:first-child h2{font-size:25px;line-height:27px}
 .lead p{font-size:12.5px;line-height:15.5px;color:#333}
 .mid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:9px 12px 0}
-.mid .pic{height:66px}
+.mid .pic{height:74px}
 .mid .tx{padding:4px 7px 6px}
 .mid h3{font-family:Georgia,serif;font-size:15.5px;line-height:17px;margin:1px 0 2px}
 .mid p{font-size:11.5px;line-height:13.5px;color:#3a3a3a}
 .mid .tag{font-size:10px;letter-spacing:.3px}
 .regions{display:grid;gap:8px;padding:9px 12px 0}
 .col .hd{color:#fff;font-weight:800;font-size:13px;letter-spacing:1px;padding:3px 7px;display:flex;justify-content:space-between}
-.col .it{font-size:11.2px;line-height:13.2px;padding:3px 0 0;display:flex;gap:4px}
+.col .it{font-size:11.6px;line-height:13.6px;padding:3px 0 0;display:flex;gap:4px}
 .col .it .num{width:15px;height:15px;font-size:9px;margin-top:0}
 .foot{position:absolute;left:12px;right:12px;bottom:6px;border-top:1px solid #b9b4aa;padding-top:4px;font-size:10.5px;color:#4a4a4a;text-align:center}
 `;
@@ -74,7 +75,7 @@ export function page(day) {
 <div class="mt"><div class="kick">ONE DAY OF WORLD NEWS · DAY ${day.dayOfYear} OF 2026</div>
 <div class="h1">${esc(day.title)}</div>
 <div class="sub">${s.length} stories · ${regionCount} regions · every one dated ${esc(day.short)}</div></div>
-<div class="globe">${day.globe || ''}</div></div>
+<div class="globe">${worldMap(s.filter((x) => x.at).map((x) => [...x.at, REGION[x.region]]))}</div></div>
 <div class="lead">${leadHtml}</div>
 <div class="mid">${midHtml}</div>
 <div class="regions">${colHtml}</div>
