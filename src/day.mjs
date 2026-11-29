@@ -93,7 +93,7 @@ export const day = {
       text: 'Liberal Jess Wilson, 36, set to be first woman elected premier; Premier Ben Carroll loses his own seat.' },
 
     { size: 'mid', region: 'ASIA', place: 'Afghanistan', at: [71.1, 34.9], art: artKunar, head: 'Blast by school kills 10 pupils', text: '110 hurt; explosives were stored next door.' },
-    { size: 'mid', region: 'ASIA', place: 'Taiwan', at: [121.5, 25], art: artTaipei, head: 'KMT keeps Taipei in local polls', text: 'Mayor Chiang re-elected; 22 cities and counties vote.' },
+    { size: 'mid', region: 'ASIA', place: 'Taiwan', at: [121.5, 25], art: artTaipei, head: 'KMT holds Taipei; DPP gains', text: 'DPP wins 10 of 22 local races, double 2022.' },
     { size: 'mid', region: 'ASIA', place: 'Myanmar', at: [95, 22], art: artMyanmar, head: 'Air strike hits wedding, 21 dead', text: 'Children among the dead, rescuers say.' },
     { size: 'mid', region: 'EUROPE', place: 'Albania', at: [19.8, 41.3], art: artAlbania, head: 'Water cannon at anti-Rama rally', text: 'Thousands march on Independence Day; 35 injured.' },
     { size: 'mid', region: 'MIDDLE EAST', place: 'Yemen', at: [44.2, 15.4], art: artYemen, head: 'Strikes on Sanaa; missile stopped', text: '13 hurt at a Sanaa fuel station; Riyadh missile intercepted.' },
@@ -122,7 +122,7 @@ export const day = {
     { size: 'brief', region: 'ASIA', place: 'Malaysia', at: [110.3, 1.6], text: 'Sarawak coalition wins 29 seats unopposed' },
     { size: 'brief', region: 'AMERICAS', place: 'Costa Rica', at: [-84.1, 9.9], text: 'UN’s Albanese held 2 nights, flies to Mexico' },
     { size: 'brief', region: 'AMERICAS', place: 'Texas', at: [-97.1, 32.6], text: 'Canada, Mexico reach 2027 Women’s World Cup' },
-    { size: 'brief', region: 'AMERICAS', place: 'California', at: [-120.6, 34.7], text: 'SpaceX scrubs Space Force launch' },
+    { size: 'brief', region: 'AMERICAS', place: 'Music', at: [-118.2, 34], text: 'Beach Boys co-founder Mike Love dies at 85' },
     { size: 'brief', region: 'AMERICAS', place: 'Citigroup', at: [-0.02, 51.5], text: '$35bn bookkeeping error' },
     { size: 'brief', region: 'SPORT', place: 'Hamburg', at: [10, 53.6], text: 'Bayern held 0-0 after Kimmich red card' },
     { size: 'brief', region: 'SPORT', place: 'Qatar GP', at: [51.5, 25.3], text: 'Russell on pole ahead of Antonelli' },
