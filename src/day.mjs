@@ -125,7 +125,7 @@ export const day = {
     { size: 'brief', region: 'ASIA', place: 'Malaysia', src: 'The Star', at: [110.3, 1.6], text: 'Sarawak coalition wins 29 seats unopposed' },
     { size: 'brief', region: 'AMERICAS', place: 'Costa Rica', src: 'Al Jazeera', at: [-84.1, 9.9], text: 'UN’s Albanese refused entry' },
     { size: 'brief', region: 'AMERICAS', place: 'Texas', src: 'ESPN', at: [-97.1, 32.6], text: 'Canada, Mexico reach Women’s World Cup' },
-    { size: 'brief', region: 'AMERICAS', place: 'Music', src: 'NBC', at: [-118.2, 34], text: 'Beach Boys’ Mike Love dies at 85' },
+    { size: 'brief', region: 'AMERICAS', place: 'US', src: 'AP', at: [-77, 38.9], text: 'Trump vows no change after poll rebuke' },
     { size: 'brief', region: 'AMERICAS', place: 'Honduras', src: 'Reuters', at: [-87.6, 14.4], text: 'Bus plunges into ravine; 9 dead, 28 hurt' },
     { size: 'brief', region: 'SPORT', place: 'Libertadores', src: 'AP', at: [-56.2, -34.9], text: 'Palmeiras beat Estudiantes 1-0' },
     { size: 'brief', region: 'SPORT', place: 'Qatar GP', src: 'F1', at: [51.5, 25.3], text: 'Russell on pole ahead of Antonelli' },
